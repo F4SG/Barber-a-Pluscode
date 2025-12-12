@@ -1,0 +1,285 @@
+.formulario-container {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 40px rgba(29, 53, 87, 0.15);
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-container:hover {
+  box-shadow: 0 15px 50px rgba(29, 53, 87, 0.2);
+  transform: translateY(-2px);
+}
+
+.formulario-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.formulario-title {
+  font-size: 2rem;
+  color: #1d3557;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.formulario-subtitle {
+  color: #666;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.reserva-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  flex: 1;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.form-field-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-field-card:focus-within {
+  border-color: #1d3557;
+  box-shadow: 0 4px 20px rgba(29, 53, 87, 0.15);
+  transform: translateY(-2px);
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #1d3557;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+}
+
+.label-icon {
+  font-size: 1.2rem;
+  filter: grayscale(100%);
+  opacity: 0.8;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 0.9rem 1.2rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: white;
+  color: #333;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: #1d3557;
+  box-shadow: 0 0 0 4px rgba(29, 53, 87, 0.1);
+  background: #fafbfc;
+}
+
+.form-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%231d3557' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 3rem;
+}
+
+.precio-display {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #fff9e6 0%, #ffeaa7 100%);
+  border-radius: 8px;
+  border-left: 4px solid #d4af37;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.precio-label {
+  color: #1d3557;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.precio-valor {
+  color: #d4af37;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.fecha-display {
+  padding: 1rem;
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-radius: 8px;
+  border: 2px solid #c8e6c9;
+}
+
+.fecha-seleccionada {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.fecha-icon {
+  font-size: 1.5rem;
+  filter: grayscale(100%);
+}
+
+.fecha-texto {
+  color: #1d3557;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.fecha-hint {
+  color: #666;
+  font-size: 0.85rem;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.fecha-pendiente {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 2px dashed #e0e0e0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+  justify-content: center;
+}
+
+.fecha-icon-pendiente {
+  font-size: 1.5rem;
+  filter: grayscale(100%);
+  opacity: 0.5;
+}
+
+.fecha-texto-pendiente {
+  color: #999;
+  font-size: 0.95rem;
+}
+
+.form-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 2px solid #f0f0f0;
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, #1d3557 0%, #2a4a6f 100%);
+  color: white;
+  border: none;
+  padding: 1.2rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(29, 53, 87, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 250px;
+  justify-content: center;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+.btn-submit:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(29, 53, 87, 0.4);
+  background: linear-gradient(135deg, #2a4a6f 0%, #1d3557 100%);
+}
+
+.btn-submit:active:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn-submit:disabled,
+.btn-submit.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-icon {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.btn-text {
+  font-weight: 700;
+}
+
+.form-hint {
+  color: #999;
+  font-size: 0.9rem;
+  margin: 0;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .formulario-container {
+    padding: 1.5rem;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .formulario-title {
+    font-size: 1.6rem;
+  }
+
+  .btn-submit {
+    width: 100%;
+    min-width: auto;
+  }
+}

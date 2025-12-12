@@ -1,0 +1,172 @@
+.main-content {
+  padding-top: 80px;
+  padding-bottom: 200px;
+  min-height: 100vh;
+}
+
+.reservas-section {
+  padding: 4rem 0;
+  margin-bottom: 200px;
+  background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+  min-height: 100vh;
+}
+
+.reservas-section .container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.reservas-section .section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  color: #1d3557;
+  margin-bottom: 1rem;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.reservas-section .section-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Layout de dos columnas para escritorio */
+.reservas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-top: 3rem;
+  align-items: start;
+}
+
+/* Calendario ocupa ambas columnas en escritorio */
+.reservas-grid .reserva-card:first-child {
+  grid-column: 1 / -1;
+  max-width: 100%;
+}
+
+/* Formulario y Confirmación lado a lado en escritorio */
+.reservas-grid .reserva-card:nth-child(2),
+.reservas-grid .reserva-card:nth-child(3) {
+  grid-column: auto;
+}
+
+.reserva-card {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.reserva-card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.reserva-card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.reserva-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.contacto-section {
+  padding: 4rem 0;
+  margin-bottom: 200px;
+  background: linear-gradient(135deg, #1e3a5f 0%, #2c4a6b 100%);
+  color: white;
+  min-height: 60vh;
+}
+
+.contacto-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.contacto-section .section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  color: white;
+  margin-bottom: 3rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.contacto-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.contacto-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contacto-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border-color: #d4af37;
+}
+
+.contacto-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #d4af37;
+}
+
+.contacto-card p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin: 0;
+  color: #e0e0e0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive: móvil - apilar todo */
+@media (max-width: 968px) {
+  .reservas-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .reservas-grid .reserva-card:first-child {
+    grid-column: 1;
+  }
+
+  .reservas-section .section-title,
+  .contacto-section .section-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .reservas-grid {
+    gap: 1.5rem;
+  }
+
+  .contacto-content {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,122 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Estilos globales elegantes y sobrios */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f9fa;
+  font-family: 'Poppins', 'Lato', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mejoras de tipografía */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1d3557;
+  font-family: 'Poppins', sans-serif;
+}
+
+p, span, div, label, input, select, button {
+  font-family: 'Poppins', 'Lato', 'Segoe UI', sans-serif;
+}
+
+/* Scrollbar personalizado elegante */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #1d3557 0%, #2a4a6f 100%);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #2a4a6f 0%, #1d3557 100%);
+}
+
+/* Animaciones globales */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Utilidades */
+.text-gradient {
+  background: linear-gradient(135deg, #1d3557 0%, #2a4a6f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Transiciones suaves para todos los elementos interactivos */
+a, button, .card, .form-field-card, .detail-card {
+  transition: all 0.3s ease;
+}
+
+/* Mejoras de accesibilidad */
+button:focus,
+input:focus,
+select:focus {
+  outline: 2px solid #1d3557;
+  outline-offset: 2px;
+}
+
+/* Emojis en color negro */
+.emoji-black {
+  filter: grayscale(100%);
+  opacity: 0.9;
+}
+
+/* Mejoras de selección de texto */
+::selection {
+  background: #1d3557;
+  color: white;
+}
+
+::-moz-selection {
+  background: #1d3557;
+  color: white;
+}

@@ -1,0 +1,257 @@
+.confirmacion-container {
+  background: white;
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 40px rgba(29, 53, 87, 0.15);
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  animation: slideInRight 0.5s ease-out;
+}
+
+.confirmacion-container:hover {
+  box-shadow: 0 15px 50px rgba(29, 53, 87, 0.2);
+  transform: translateY(-2px);
+}
+
+.confirmacion-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.confirmacion-title {
+  font-size: 2rem;
+  color: #1d3557;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.confirmacion-subtitle {
+  color: #666;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.confirmacion-content {
+  flex: 1;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.confirmacion-success {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.success-badge {
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+  border-radius: 12px;
+  border: 2px solid #c8e6c9;
+}
+
+.success-icon {
+  font-size: 3.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+  filter: grayscale(100%);
+  animation: bounce 1s ease-in-out;
+}
+
+.success-title {
+  color: #1d3557;
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.turno-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.detail-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.detail-card:hover {
+  border-color: #1d3557;
+  box-shadow: 0 4px 15px rgba(29, 53, 87, 0.1);
+  transform: translateX(5px);
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.detail-icon {
+  font-size: 1.2rem;
+  filter: grayscale(100%);
+  opacity: 0.8;
+}
+
+.detail-label {
+  color: #666;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.detail-value {
+  color: #1d3557;
+  font-weight: 700;
+  font-size: 1.1rem;
+  word-break: break-word;
+}
+
+.fecha-formateada {
+  color: #1d3557;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.precio-card {
+  background: linear-gradient(135deg, #fff9e6 0%, #ffeaa7 100%);
+  border: 2px solid #d4af37;
+}
+
+.precio-card .detail-value {
+  color: #d4af37;
+  font-size: 1.5rem;
+}
+
+.confirmacion-footer {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 2px solid #f0f0f0;
+}
+
+.confirmacion-message {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  border-left: 4px solid #1d3557;
+  color: #1d3557;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.message-icon {
+  font-size: 1.2rem;
+  filter: grayscale(100%);
+  flex-shrink: 0;
+}
+
+.no-seleccion {
+  text-align: center;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.no-seleccion-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.3;
+  filter: grayscale(100%);
+}
+
+.no-seleccion-title {
+  color: #999;
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.no-seleccion-text {
+  color: #bbb;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.no-seleccion-hint {
+  background: #f8f9fa;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  border: 2px dashed #e0e0e0;
+  color: #999;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 400px;
+}
+
+.hint-icon {
+  font-size: 1.2rem;
+  color: #1d3557;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .confirmacion-container {
+    padding: 1.5rem;
+  }
+
+  .confirmacion-title {
+    font-size: 1.6rem;
+  }
+
+  .success-icon {
+    font-size: 2.5rem;
+  }
+}

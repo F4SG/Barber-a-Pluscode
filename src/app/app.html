@@ -1,0 +1,52 @@
+<app-header></app-header>
+
+<main class="main-content">
+  <app-home></app-home>
+  
+  <app-servicios></app-servicios>
+
+  <section id="reservas" class="reservas-section">
+    <div class="container">
+      <h2 class="section-title">Reserva tu Turno</h2>
+      <p class="section-subtitle">Selecciona la fecha, completa el formulario y confirma tu reserva</p>
+      
+      <div class="reservas-grid">
+        <div class="reserva-card">
+          <app-calendario (fechaSeleccionada)="formulario.recibirFecha($event)"></app-calendario>
+        </div>
+        <div class="reserva-card">
+          <app-formulario-reserva #formulario [servicios]="servicios"></app-formulario-reserva>
+        </div>
+        <div class="reserva-card">
+          <app-confirmacion-turno></app-confirmacion-turno>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto-section">
+    <div class="container">
+      <h1 class="section-title">Contáctanos</h1>
+      <div class="contacto-content">
+        <div class="contacto-card">
+          
+          <p>Calle Principal 123<br>Bolivia, Santa Cruz</p>
+        </div>
+        <div class="contacto-card">
+          <h3>📞 Teléfono</h3>
+          <p>+34 123 456 789</p>
+        </div>
+        <div class="contacto-card">
+          <h3>📧 Email</h3>
+          <p>info@barberiapluscode.com</p>
+        </div>
+        <div class="contacto-card">
+          <h3>🕐 Horario</h3>
+          <p>Lun - Vie: 9:00 - 20:00<br>Sáb: 9:00 - 18:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<app-footer></app-footer>

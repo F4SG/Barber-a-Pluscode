@@ -1,0 +1,21 @@
+<header class="header-fixed">
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-brand">
+        <h1 class="logo">Barbería Pluscode</h1>
+      </div>
+      <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" [class.active]="menuAbierto">
+        <li><a (click)="scrollToSection('home')" class="nav-link">Inicio</a></li>
+        <li><a (click)="scrollToSection('servicios')" class="nav-link">Servicios</a></li>
+        <li><a (click)="scrollToSection('reservas')" class="nav-link">Reservas</a></li>
+        <li><a (click)="scrollToSection('contacto')" class="nav-link">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+

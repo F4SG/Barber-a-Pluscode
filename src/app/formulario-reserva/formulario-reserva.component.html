@@ -1,0 +1,80 @@
+<div class="formulario-container">
+  <div class="formulario-header">
+    <h3 class="formulario-title">📝 Formulario de Reserva</h3>
+    <p class="formulario-subtitle">Complete los datos para confirmar su turno</p>
+  </div>
+
+  <form #form="ngForm" (ngSubmit)="reservar(form)" class="reserva-form">
+    <div class="form-grid">
+      <!-- Campo Cliente -->
+      <div class="form-field-card">
+        <label class="form-label">
+          <span class="label-icon">👤</span>
+          Cliente
+        </label>
+        <input 
+          type="text" 
+          name="cliente" 
+          ngModel 
+          class="form-input" 
+          required
+          placeholder="Ingrese su nombre completo"
+          autocomplete="name">
+      </div>
+
+      <!-- Campo Servicio -->
+      <div class="form-field-card">
+        <label class="form-label">
+          <span class="label-icon">💈</span>
+          Servicio
+        </label>
+        <select name="servicio" ngModel class="form-select" required>
+          <option value="" disabled selected>Seleccione un servicio</option>
+          <option *ngFor="let s of servicios" [value]="s">
+            {{ s }} - {{ obtenerPrecioFormateado(s) }}
+          </option>
+        </select>
+        <div class="precio-display" *ngIf="form.value.servicio && obtenerPrecio(form.value.servicio) > 0">
+          <span class="precio-label">Precio:</span>
+          <span class="precio-valor">{{ obtenerPrecioFormateado(form.value.servicio) }}</span>
+        </div>
+      </div>
+
+      <!-- Campo Fecha -->
+      <div class="form-field-card">
+        <label class="form-label">
+          <span class="label-icon">📅</span>
+          Fecha
+        </label>
+        <div class="fecha-display" *ngIf="fechaSeleccionada; else noFecha">
+          <div class="fecha-seleccionada">
+            <span class="fecha-icon">✅</span>
+            <span class="fecha-texto">{{ fechaSeleccionada | date:'fullDate':'es' }}</span>
+          </div>
+          <small class="fecha-hint">Haga clic en "Seleccionar Fecha" para cambiar</small>
+        </div>
+        <ng-template #noFecha>
+          <div class="fecha-pendiente">
+            <span class="fecha-icon-pendiente">⏰</span>
+            <span class="fecha-texto-pendiente">Seleccione una fecha en el calendario</span>
+          </div>
+        </ng-template>
+      </div>
+    </div>
+
+    <!-- Botón de envío -->
+    <div class="form-actions">
+      <button 
+        type="submit" 
+        class="btn-submit" 
+        [disabled]="!form.valid || !fechaSeleccionada"
+        [class.disabled]="!form.valid || !fechaSeleccionada">
+        <span class="btn-icon">✓</span>
+        <span class="btn-text">Confirmar Reserva</span>
+      </button>
+      <p class="form-hint" *ngIf="!form.valid || !fechaSeleccionada">
+        Complete todos los campos para continuar
+      </p>
+    </div>
+  </form>
+</div>

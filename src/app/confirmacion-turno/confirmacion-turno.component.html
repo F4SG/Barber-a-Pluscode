@@ -1,0 +1,68 @@
+<div class="confirmacion-container">
+  <div class="confirmacion-header">
+    <h3 class="confirmacion-title">✅ Confirmación del Turno</h3>
+    <p class="confirmacion-subtitle">Detalles de su reserva</p>
+  </div>
+
+  <div *ngIf="turno$ | async as turno; else noSeleccion" class="confirmacion-content">
+    <div class="confirmacion-success">
+      <div class="success-badge">
+        <span class="success-icon">🎉</span>
+        <h4 class="success-title">¡Reserva Confirmada!</h4>
+      </div>
+      
+      <div class="turno-details">
+        <div class="detail-card">
+          <div class="detail-header">
+            <span class="detail-icon">👤</span>
+            <span class="detail-label">Cliente</span>
+          </div>
+          <div class="detail-value">{{ turno.cliente }}</div>
+        </div>
+
+        <div class="detail-card">
+          <div class="detail-header">
+            <span class="detail-icon">📅</span>
+            <span class="detail-label">Fecha y Hora</span>
+          </div>
+          <div class="detail-value fecha-formateada">{{ formatearFecha(turno.fecha) }}</div>
+        </div>
+
+        <div class="detail-card">
+          <div class="detail-header">
+            <span class="detail-icon">💈</span>
+            <span class="detail-label">Servicio</span>
+          </div>
+          <div class="detail-value">{{ turno.servicio }}</div>
+        </div>
+
+        <div class="detail-card precio-card">
+          <div class="detail-header">
+            <span class="detail-icon">💰</span>
+            <span class="detail-label">Precio</span>
+          </div>
+          <div class="detail-value precio-valor">{{ obtenerPrecio(turno.servicio) }}</div>
+        </div>
+      </div>
+
+      <div class="confirmacion-footer">
+        <p class="confirmacion-message">
+          <span class="message-icon">ℹ️</span>
+          Su reserva ha sido registrada exitosamente. Le esperamos en nuestra barbería.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <ng-template #noSeleccion>
+    <div class="no-seleccion">
+      <div class="no-seleccion-icon">📋</div>
+      <h4 class="no-seleccion-title">No hay turno seleccionado</h4>
+      <p class="no-seleccion-text">Complete el formulario de reserva para confirmar su turno</p>
+      <div class="no-seleccion-hint">
+        <span class="hint-icon">→</span>
+        <span>Los datos aparecerán aquí una vez que complete el formulario</span>
+      </div>
+    </div>
+  </ng-template>
+</div>

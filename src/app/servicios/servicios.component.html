@@ -1,0 +1,21 @@
+<section id="servicios" class="servicios-section">
+  <div class="container">
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <p class="section-subtitle">Descubre nuestra amplia gama de servicios profesionales</p>
+    
+    <div class="servicios-grid">
+      <div 
+        *ngFor="let servicio of servicios" 
+        class="servicio-card"
+        [style.border-top-color]="servicio.color">
+        <div class="servicio-icon" [style.background]="servicio.color">
+          <span class="icon-emoji">{{ servicio.icono }}</span>
+        </div>
+        <h3 class="servicio-nombre">{{ servicio.nombre }}</h3>
+        <p class="servicio-descripcion">{{ servicio.descripcion }}</p>
+        <div class="servicio-precio">{{ servicio.precio }}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
